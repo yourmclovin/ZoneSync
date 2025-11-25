@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B01234560000001 /* ZoneSyncApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234560000002; };
+		B01234570000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234570000002; };
+		B01234580000001 /* TimeZoneLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234580000002; };
+		B01234590000001 /* LocationGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234590000002; };
+		B01234600000001 /* ZoneSyncViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234600000002; };
+		B01234610000001 /* TimeGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234610000002; };
+		B01234620000001 /* TimeColumnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234620000002; };
+		B01234630000001 /* LocationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234630000002; };
+		B01234640000001 /* AddLocationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234640000002; };
+		B01234650000001 /* TimeZoneService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234650000002; };
+		B01234660000001 /* DSTService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234660000002; };
+		B01234700000001 /* ViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234700000002; };
+		B01234710000001 /* TimeZoneServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234710000002; };
+		B01234720000001 /* DSTServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01234720000002; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B01234560000002 /* ZoneSyncApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneSyncApp.swift; sourceTree = "<group>"; };
+		B01234570000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B01234580000002 /* TimeZoneLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZoneLocation.swift; sourceTree = "<group>"; };
+		B01234590000002 /* LocationGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationGroup.swift; sourceTree = "<group>"; };
+		B01234600000002 /* ZoneSyncViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneSyncViewModel.swift; sourceTree = "<group>"; };
+		B01234610000002 /* TimeGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeGridView.swift; sourceTree = "<group>"; };
+		B01234620000002 /* TimeColumnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeColumnView.swift; sourceTree = "<group>"; };
+		B01234630000002 /* LocationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationListView.swift; sourceTree = "<group>"; };
+		B01234640000002 /* AddLocationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddLocationSheet.swift; sourceTree = "<group>"; };
+		B01234650000002 /* TimeZoneService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZoneService.swift; sourceTree = "<group>"; };
+		B01234660000002 /* DSTService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTService.swift; sourceTree = "<group>"; };
+		B01234700000002 /* ViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelTests.swift; sourceTree = "<group>"; };
+		B01234710000002 /* TimeZoneServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZoneServiceTests.swift; sourceTree = "<group>"; };
+		B01234720000002 /* DSTServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTServiceTests.swift; sourceTree = "<group>"; };
+		B01234800000001 /* ZoneSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZoneSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01234900000001 /* ZoneSyncTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZoneSyncTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B01234100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B01234800000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01234900000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B01234000000001 = {
+			isa = PBXGroup;
+			children = (
+				B01234100000002 /* Sources */,
+				B01234200000002 /* Tests */,
+				B01234300000002 /* Products */,
+				B01234100000001 /* Info.plist */,
+				B01234400000001 /* README.md */,
+				B01234500000001 /* CONTRIBUTING.md */,
+				B01234600000001 /* ROADMAP.md */,
+			);
+			sourceTree = "<group>";
+		};
+		B01234100000002 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B01234110000001 /* App */,
+				B01234120000001 /* Models */,
+				B01234130000001 /* ViewModels */,
+				B01234140000001 /* Views */,
+				B01234150000001 /* Services */,
+				B01234160000001 /* Utilities */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		B01234110000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B01234560000002 /* ZoneSyncApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B01234120000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B01234580000002 /* TimeZoneLocation.swift */,
+				B01234590000002 /* LocationGroup.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B01234130000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B01234600000002 /* ZoneSyncViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B01234140000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B01234570000002 /* ContentView.swift */,
+				B01234610000002 /* TimeGridView.swift */,
+				B01234620000002 /* TimeColumnView.swift */,
+				B01234630000002 /* LocationListView.swift */,
+				B01234640000002 /* AddLocationSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B01234150000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B01234650000002 /* TimeZoneService.swift */,
+				B01234660000002 /* DSTService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B01234160000001 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		B01234200000002 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B01234210000001 /* ZoneSyncTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		B01234210000001 /* ZoneSyncTests */ = {
+			isa = PBXGroup;
+			children = (
+				B01234700000002 /* ViewModelTests.swift */,
+				B01234710000002 /* TimeZoneServiceTests.swift */,
+				B01234720000002 /* DSTServiceTests.swift */,
+			);
+			path = ZoneSyncTests;
+			sourceTree = "<group>";
+		};
+		B01234300000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B01234800000001 /* ZoneSync.app */,
+				B01234900000001 /* ZoneSyncTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B01234800000003 /* ZoneSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01234A00000001 /* Build configuration list for PBXNativeTarget "ZoneSync" */;
+			buildPhases = (
+				B01234800000004 /* Sources */,
+				B01234800000002 /* Frameworks */,
+				B01234800000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZoneSync;
+			productName = ZoneSync;
+			productReference = B01234800000001 /* ZoneSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B01234900000003 /* ZoneSyncTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01234B00000001 /* Build configuration list for PBXNativeTarget "ZoneSyncTests" */;
+			buildPhases = (
+				B01234900000004 /* Sources */,
+				B01234900000002 /* Frameworks */,
+				B01234900000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B01234A10000001 /* PBXTargetDependency */,
+			);
+			name = ZoneSyncTests;
+			productName = ZoneSyncTests;
+			productReference = B01234900000001 /* ZoneSyncTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B01234000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B01234800000003 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					B01234900000003 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = B01234800000003;
+					};
+				};
+			};
+			buildConfigurationList = B01234000000003 /* Build configuration list for PBXProject "ZoneSync" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B01234000000001;
+			productRefGroup = B01234300000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B01234800000003 /* ZoneSync */,
+				B01234900000003 /* ZoneSyncTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B01234800000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01234900000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B01234800000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01234560000001 /* ZoneSyncApp.swift in Sources */,
+				B01234570000001 /* ContentView.swift in Sources */,
+				B01234580000001 /* TimeZoneLocation.swift in Sources */,
+				B01234590000001 /* LocationGroup.swift in Sources */,
+				B01234600000001 /* ZoneSyncViewModel.swift in Sources */,
+				B01234610000001 /* TimeGridView.swift in Sources */,
+				B01234620000001 /* TimeColumnView.swift in Sources */,
+				B01234630000001 /* LocationListView.swift in Sources */,
+				B01234640000001 /* AddLocationSheet.swift in Sources */,
+				B01234650000001 /* TimeZoneService.swift in Sources */,
+				B01234660000001 /* DSTService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01234900000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B01234700000001 /* ViewModelTests.swift in Sources */,
+				B01234710000001 /* TimeZoneServiceTests.swift in Sources */,
+				B01234720000001 /* DSTServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B01234A10000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B01234800000003 /* ZoneSync */;
+			targetProxy = B01234A20000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B01234000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_DIALECT = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_LEVEL = c99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B01234000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_DIALECT = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_LEVEL = c99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = fast;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		B01234A00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ZoneSync/ZoneSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZoneSync/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourmclovin.ZoneSync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B01234A00000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ZoneSync/ZoneSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZoneSync/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourmclovin.ZoneSync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		B01234B00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourmclovin.ZoneSyncTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZoneSync.app/Contents/MacOS/ZoneSync";
+			};
+			name = Debug;
+		};
+		B01234B00000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourmclovin.ZoneSyncTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZoneSync.app/Contents/MacOS/ZoneSync";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B01234000000003 /* Build configuration list for PBXProject "ZoneSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01234000000003 /* Debug */,
+				B01234000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B01234A00000001 /* Build configuration list for PBXNativeTarget "ZoneSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01234A00000001 /* Debug */,
+				B01234A00000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B01234B00000001 /* Build configuration list for PBXNativeTarget "ZoneSyncTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01234B00000001 /* Debug */,
+				B01234B00000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B01234000000002 /* Project object */;
+}
